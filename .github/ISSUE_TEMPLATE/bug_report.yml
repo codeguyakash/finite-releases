@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Finite for macOS
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Finite Version
+      placeholder: e.g. v1.0.1
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Mac Model
+      placeholder: e.g. macOS 15.2 on MacBook Pro M2
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce it.
+    validations:
+      required: true
