@@ -69,7 +69,12 @@ Enter your date of birth and assumed lifespan once. Finite ticks down every seco
 2. Open `Finite.dmg` and drag **Finite** into **Applications**.
 3. Launch **Finite** from Applications — the countdown appears in your menu bar.
 
-> **First-launch Gatekeeper note:** If macOS blocks opening the app on first launch, run `xattr -cr /Applications/Finite.app` in Terminal or right-click **Finite** in Applications → **Open** once.
+> **First-launch on macOS (System Settings):**
+> 1. Try opening **Finite** from Applications — a macOS warning will appear. Click **Done**.
+> 2. Open **System Settings → Privacy & Security** and scroll down to the **Security** section.
+> 3. You'll see a message like *"Finite was blocked..."* — click **Open Anyway** and enter your Mac password.
+>
+> *(Newer macOS versions no longer support the older right-click → Open shortcut. Exact menu names may vary slightly depending on your macOS version.)*
 
 ---
 
