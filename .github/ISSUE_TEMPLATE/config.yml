@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Website & FAQ
+    url: https://tryfinite.codeguyakash.in
+    about: Interactive preview, installation guide, and frequently asked questions
+  - name: Changelog
+    url: https://tryfinite.codeguyakash.in/changelog
+    about: View release notes for all versions
+  - name: Email Support
+    url: mailto:finite@codeguyakash.in
+    about: Reach out directly for help or private inquiries
