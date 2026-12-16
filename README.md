@@ -1,87 +1,97 @@
-# Finite
+<p align="center">
+  <img src="https://tryfinite.codeguyakash.in/logo.png" alt="Finite logo" width="76" height="76" />
+</p>
 
-**A minimal macOS menu bar countdown and desktop widget that keeps your remaining time in sight.**
+<h1 align="center">Finite</h1>
 
-Finite shows how much time you have left, every second, based on your birth date and an assumed lifespan. No notifications, no accounts, no internet. It sits quietly in your menu bar so you plan your days on purpose.
+<p align="center">
+  <strong>The clock you can't ignore.</strong><br />
+  A minimal macOS menu bar countdown and desktop widget that keeps your remaining lifetime in sight — 100% offline.
+</p>
 
-```
-⏳ 15,582d 05:50:18
-```
+<p align="center">
+  <a href="https://tryfinite.codeguyakash.in">Website</a> ·
+  <a href="https://github.com/codeguyakash/finite-releases/releases/latest/download/Finite.dmg">Download for Mac</a> ·
+  <a href="https://github.com/codeguyakash/finite-releases/releases">Releases</a> ·
+  <a href="https://github.com/codeguyakash/finite-releases/blob/main/CHANGELOG.md">Changelog</a>
+</p>
 
-<!-- Add a screenshot or short screen recording here:
-![Finite in the menu bar](assets/menubar.png)
-![Finite desktop widget](assets/widget.png)
--->
+---
 
-## Download
+## About
 
-**[Download the latest version for macOS →](../../releases/latest)**
+**Finite** is a lightweight, distraction-free macOS utility that turns an abstract number—how much time you have left—into a calm, quiet presence in your menu bar and on your desktop.
 
-Free · Works offline · macOS 13 or later · No account needed
+Enter your date of birth and assumed lifespan once. Finite ticks down every second without notifications, badges, accounts, or internet access.
 
-## Install
+> *"Every second is precious. Don't waste it."*
 
-1. Download the latest `.dmg` from the [Releases page](../../releases/latest).
-2. Open the `.dmg` and drag **Finite** into your **Applications** folder.
-3. Open Finite from Applications. Its countdown appears in your menu bar.
+---
 
-> **If macOS says the app can't be opened:** right-click (or Control-click) **Finite** in Applications, choose **Open**, then confirm **Open** once. After that it launches normally.
-> *(Remove this note once the app is signed and notarized.)*
+## Use Cases
 
-## Set up
+- **Intentional Daily Focus**: Keep a quiet reminder in the top-right corner of your Mac so you spend hours on work that actually matters.
+- **Zero-Noise Perspective**: Unlike calendars, reminders, or habit trackers, Finite never interrupts you with alerts or pop-ups.
+- **Always Visible on Your Desktop**: Pin the Small (`2×2`) or Medium (`4×2`) macOS desktop widget beside your clock and calendar for an instant daily perspective.
+- **Fits Any MacBook Notch**: Switch between 5 clean menu bar formats (`Days & Time`, `Full Units`, `Total Days Only`, `Years & Days`, `Colon Separated`) with zero-jitter rendering.
 
-1. Click the countdown in your menu bar.
-2. Enter your **birth date**.
-3. Set your **assumed lifespan**.
-4. Glance at the menu bar whenever you like. Add the desktop widget from the macOS widget gallery if you want it on your desktop too.
+---
 
-## What it does
+## Screenshots
 
-- **Always visible.** The countdown lives in your menu bar and in a desktop widget, so it never takes space in the Dock.
-- **Daily awareness, no noise.** It reminds you that time is limited without notifications or distractions.
-- **Lightweight.** A small native menu bar app that does one thing.
+### Menu Bar & Popover
 
-## Privacy
+<p align="center">
+  <img src="https://tryfinite.codeguyakash.in/screenshots/menubar.png" alt="Finite in the macOS menu bar" width="720" />
+</p>
 
-Finite is built to be private by design.
+<p align="center">
+  <img src="https://tryfinite.codeguyakash.in/screenshots/popover.png" alt="Finite detailed countdown popover" width="380" />
+</p>
 
-- No account or sign-in
-- No internet connection needed or used
-- No analytics, no tracking
-- Your birth date and settings are stored only on your Mac
+### Desktop Widgets (`Small` & `Medium`)
 
-Download counts are measured on this repository and on the website, never inside the app.
+<p align="center">
+  <img src="https://tryfinite.codeguyakash.in/screenshots/widget-small.png" alt="Finite Small desktop widget" width="200" />
+  &nbsp;&nbsp;
+  <img src="https://tryfinite.codeguyakash.in/screenshots/widget-medium.png" alt="Finite Medium desktop widget" width="400" />
+</p>
 
-## Requirements
+<p align="center">
+  <img src="https://tryfinite.codeguyakash.in/screenshots/desktop-widget.png" alt="Finite desktop widget on macOS workspace" width="720" />
+</p>
 
-- macOS 13 or later
+---
 
-## FAQ
+## Download & Install
 
-**Does Finite need an internet connection?**
-No. It works fully offline.
+1. Download the latest **`Finite.dmg`** from the [Releases page](https://github.com/codeguyakash/finite-releases/releases).
+2. Open `Finite.dmg` and drag **Finite** into **Applications**.
+3. Launch **Finite** from Applications — the countdown appears in your menu bar.
 
-**Where is my data stored?**
-Locally on your Mac. Nothing is sent anywhere.
+> **First-launch Gatekeeper note:** If macOS blocks opening the app on first launch, run `xattr -cr /Applications/Finite.app` in Terminal or right-click **Finite** in Applications → **Open** once.
 
-**How is the remaining time calculated?**
-From the birth date and assumed lifespan you enter. It is a simple countdown, not a medical or actuarial prediction.
+---
 
-**How do I uninstall it?**
-Quit Finite from the menu bar, then drag it from Applications to the Trash.
+## 100% Private & Offline
+
+- No account or sign-up
+- No internet connection required
+- No analytics, telemetry, or tracking
+- Preferences stay strictly on your Mac in local `UserDefaults`
+
+Read the full [Privacy Policy](https://tryfinite.codeguyakash.in/privacy).
+
+---
 
 ## Changelog
 
-See the [Releases page](../../releases) for release notes for every version.
+See [CHANGELOG.md](./CHANGELOG.md) or the [live changelog](https://tryfinite.codeguyakash.in/changelog) for version history and release notes.
 
-## Feedback and bugs
+---
 
-Found a bug or have an idea? [Open an issue](../../issues) in this repository.
+## Contact
 
-## License
-
-Finite is free to download and use. The source code is closed, and all rights are reserved. Please do not redistribute the app without permission.
-
-## Made by
-
-Built by [Akash](https://codeguyakash.in) · [GitHub](https://github.com/codeguyakash)
+- **Website**: [tryfinite.codeguyakash.in](https://tryfinite.codeguyakash.in)
+- **Email**: [finite@codeguyakash.in](mailto:finite@codeguyakash.in)
+- **Developer**: [CODEGUYAKASH](https://codeguyakash.in) · [GitHub](https://github.com/codeguyakash)
