@@ -1,8 +1,50 @@
+Finite for macOS — End User License Agreement
+
 Copyright (c) 2026 Akash (CODEGUYAKASH). All rights reserved.
 
-Finite for macOS is free to download and use for personal, non-commercial use.
+1. LICENSE
+Finite ("the Software") is licensed, not sold. You are granted a
+non-exclusive, non-transferable, revocable license to download, install
+and use the Software for personal, non-commercial purposes free of charge.
+"Non-commercial" means use that is not part of a business, paid work, or
+any activity intended to generate revenue.
 
-Restrictions:
-- You may not redistribute, repackage, sell, or host the Finite application or .dmg installer without prior written permission from the author.
-- The source code of Finite is proprietary and closed.
-- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+2. RESTRICTIONS
+You may not:
+- redistribute, repackage, sell, rent, sublicense, or host the Software
+  or its .dmg installer without prior written permission from the author;
+- reverse engineer, decompile, disassemble, or attempt to derive the
+  source code of the Software, except where applicable law permits it
+  despite this restriction;
+- modify the Software or create derivative works from it;
+- remove or alter any copyright or proprietary notices.
+
+3. OWNERSHIP
+The Software, including its source code, design and branding, is
+proprietary and closed-source. All rights not expressly granted are
+reserved by the author.
+
+4. THIRD-PARTY COMPONENTS
+The Software may include third-party components under their own licenses,
+which remain the property of their respective owners.
+
+5. TERMINATION
+This license ends automatically if you violate any of its terms. On
+termination you must stop using the Software and delete all copies.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL OR CONSEQUENTIAL DAMAGES, INCLUDING
+LOSS OF DATA, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+8. GOVERNING LAW
+This agreement is governed by the laws of India. Disputes are subject to
+the courts of Delhi, India.
+
+9. CONTACT
+For commercial licensing or permissions: legal@codeguyakash.in
