@@ -2,12 +2,10 @@
 
 All notable changes to **Finite** for macOS and its website are documented in this file.
 
-## [v1.0.3](https://github.com/codeguyakash/finite-releases/releases/tag/v1.0.3) — 2026-12-17
+## [v1.0.4](https://github.com/codeguyakash/finite-releases/releases/tag/v1.0.4) — 2026-12-17
 
 ### Changed
-- fix(ci): sign FiniteWidget.appex and Finite.app with entitlements for WidgetKit
-- chore: add project configuration, CI workflow, and documentation standards
-- ci: automate XcodeGen build, CHANGELOG sync, and dynamic site version
+- fix(widget): include AppIcon in FiniteWidget.appex for Widget Gallery
 
 ---
 
