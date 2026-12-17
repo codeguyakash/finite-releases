@@ -2,6 +2,18 @@
 
 All notable changes to **Finite** for macOS and its website are documented in this file.
 
+## [v1.0.2](https://github.com/codeguyakash/finite-releases/releases/tag/v1.0.2) — 2026-12-17
+
+### Added
+- Clickable app icon + `FINITE` header in the menu bar popover linking directly to `tryfinite.codeguyakash.in`.
+- **Check Latest Version** button in Settings opening the latest release page.
+- Step-by-step macOS `/install` guide on the website with System Settings → Privacy & Security screenshots.
+
+### Changed
+- Compacted menu bar popover and Settings layout (`360px` width) to remove extra empty spacing.
+
+---
+
 ## [v1.0.1](https://github.com/codeguyakash/finite-releases/releases/tag/v1.0.1) — 2026-12-16
 
 ### Added
