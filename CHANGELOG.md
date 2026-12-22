@@ -2,10 +2,26 @@
 
 All notable changes to **Finite** for macOS and its website are documented in this file.
 
-## [v1.0.4](https://github.com/codeguyakash/finite-releases/releases/tag/v1.0.4) — 2026-12-17
+## [v1.0.5](https://github.com/codeguyakash/finite-releases/releases/tag/v1.0.5) — 2026-12-22
 
 ### Changed
-- fix(widget): include AppIcon in FiniteWidget.appex for Widget Gallery
+- feat: add linting workflow with Makefile and refactor settings decoding
+- style: remove trailing whitespace in CountdownSettings.swift
+- style: remove extraneous newline in CountdownSettings.swift
+- refactor: format code and simplify date calculation in CountdownSettings
+- ci: improve github actions workflows and code signing robustness
+- Notification Added
+- refactor: remove redundant documentation comments across codebase
+- feat(site): add smooth open/close animation to FAQ accordion
+- fix(site): remove Coffee icons from navbar, keep only Heart + Sponsor
+- feat(site): add dedicated /sponsor page with full notarization details
+- feat(site): add hover tooltips for Buy Me a Coffee and GitHub Sponsors in navbar
+- fix(site): group Coffee and pink Sponsor links closely in one div
+- fix(site): show Coffee icon-only and Sponsor with pink heart in navbar
+- feat(site): show both Buy Me a Coffee and pink Sponsor links in navbar
+- feat(site): add Sponsor link with pink heart to navbar
+- fix(site): match navbar download button style and radius with primary CTAs
+- feat(site): add Help Finite get notarized support section
 
 ---
 
