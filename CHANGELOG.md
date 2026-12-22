@@ -5,6 +5,7 @@ All notable changes to **Finite** for macOS and its website are documented in th
 ## [v1.0.5](https://github.com/codeguyakash/finite-releases/releases/tag/v1.0.5) — 2026-12-22
 
 ### Changed
+- fix: remove verify-tag flag from release workflow GitHub release step
 - feat: add linting workflow with Makefile and refactor settings decoding
 - style: remove trailing whitespace in CountdownSettings.swift
 - style: remove extraneous newline in CountdownSettings.swift
